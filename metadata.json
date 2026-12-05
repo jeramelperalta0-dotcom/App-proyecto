@@ -1,0 +1,6 @@
+{
+  "name": "Aulas Resilientes y Conectadas",
+  "description": "Plataforma estudiantil STEAM para el registro de datos offline (Censo de Chatarra, Bitácora Energética, Encuesta Docente) y exportación automática a Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
